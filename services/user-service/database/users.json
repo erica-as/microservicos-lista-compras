@@ -1,0 +1,89 @@
+[
+  {
+    "id": "d1a08413-209b-438d-8e6e-370a16b00953",
+    "email": "admin@microservices.com",
+    "username": "admin",
+    "password": "$2a$12$hdd9fw2VVo00Lkym5Tb/MegwXPDyUJ0ErxhRoLIRFgU6K2yWUrCAy",
+    "firstName": "Administrador",
+    "lastName": "Sistema",
+    "role": "admin",
+    "status": "active",
+    "createdAt": "2025-09-21T23:43:03.756Z",
+    "updatedAt": "2025-09-21T23:43:03.759Z"
+  },
+  {
+    "id": "bd071009-a5d7-49dc-99a1-37446839b904",
+    "email": "demo1758498261675@microservices.com",
+    "username": "demo1758498261675",
+    "password": "$2a$12$6NbeJs23yYekIH.vBDPE.e.xEH8gcn50bxi2jOGE2kZb8TjMBuaym",
+    "firstName": "Demo",
+    "lastName": "User",
+    "role": "user",
+    "status": "active",
+    "profile": {
+      "bio": null,
+      "avatar": null,
+      "preferences": {
+        "theme": "light",
+        "language": "pt-BR"
+      }
+    },
+    "metadata": {
+      "registrationDate": "2025-09-21T23:44:22.549Z",
+      "lastLogin": null,
+      "loginCount": 0
+    },
+    "createdAt": "2025-09-21T23:44:22.550Z",
+    "updatedAt": "2025-09-21T23:44:22.550Z"
+  },
+  {
+    "id": "ae68f66f-4f97-41aa-a789-3fcdf38cf467",
+    "email": "erica.asnt@hotmail.com",
+    "username": "ericaas",
+    "password": "$2a$12$kkk1uGGxFNKODnjOVtq3IeKNpRNCgCWsIbk26ZA.pPOyrq3w8XxRO",
+    "firstName": "Erica",
+    "lastName": "Alves",
+    "role": "user",
+    "status": "active",
+    "profile": {
+      "bio": null,
+      "avatar": null,
+      "preferences": {
+        "theme": "light",
+        "language": "pt-BR"
+      }
+    },
+    "metadata": {
+      "registrationDate": "2025-09-21T23:47:32.922Z",
+      "lastLogin": null,
+      "loginCount": 0
+    },
+    "createdAt": "2025-09-21T23:47:32.924Z",
+    "updatedAt": "2025-09-21T23:47:32.924Z"
+  },
+  {
+    "id": "3b12c0d3-e63b-4e2a-9d86-83f8dd3954fc",
+    "email": "erica.asnt@gmail.com",
+    "username": "erinhaas",
+    "password": "$2a$12$FOXp9AhiBIC13TYLLkdur.TgJK/hfN1ITgxmLrv0dkDfCZFZFMLC6",
+    "firstName": "Erica",
+    "lastName": "Santos",
+    "role": "user",
+    "status": "active",
+    "profile": {
+      "bio": null,
+      "avatar": null,
+      "preferences": {
+        "theme": "light",
+        "language": "pt-BR"
+      }
+    },
+    "metadata": {
+      "registrationDate": "2025-09-22T00:51:30.803Z",
+      "lastLogin": null,
+      "loginCount": 0
+    },
+    "createdAt": "2025-09-22T00:51:30.805Z",
+    "updatedAt": "2025-09-22T00:51:30.805Z"
+  }
+]

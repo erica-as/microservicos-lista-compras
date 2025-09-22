@@ -1,0 +1,33 @@
+{
+  "user-service": {
+    "url": "http://localhost:3001",
+    "version": "1.0.0",
+    "database": "JSON-NoSQL",
+    "endpoints": [
+      "/health",
+      "/auth/register",
+      "/auth/login",
+      "/users",
+      "/search"
+    ],
+    "registeredAt": 1758504201286,
+    "lastHealthCheck": 1758505131498,
+    "healthy": true,
+    "pid": 18948
+  },
+  "product-service": {
+    "url": "http://127.0.0.1:3002",
+    "version": "1.0.0",
+    "database": "JSON-NoSQL",
+    "endpoints": [
+      "/health",
+      "/products",
+      "/categories",
+      "/search"
+    ],
+    "registeredAt": 1758504215969,
+    "lastHealthCheck": 1758505127508,
+    "healthy": true,
+    "pid": 13020
+  }
+}
